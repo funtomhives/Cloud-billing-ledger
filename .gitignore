@@ -3,7 +3,5 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-data/raw/*
 !data/raw/.gitkeep
-data/processed/*.csv
 !data/processed/.gitkeep
